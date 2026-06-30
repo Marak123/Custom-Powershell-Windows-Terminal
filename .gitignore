@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────
+#  OS junk
+# ─────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ─────────────────────────────────────────────
+#  Editors / IDE
+# ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ─────────────────────────────────────────────
+#  Temp / backup files
+# ─────────────────────────────────────────────
+*.bak
+*.tmp
+*.swp
+*~
+
+# ─────────────────────────────────────────────
+#  Locally generated files (do NOT commit)
+# ─────────────────────────────────────────────
+# oh-my-posh prompt cache, generated per-machine (see README, Step 6)
+.posh_init.ps1
+
+# Loose fonts extracted from Meslo.zip — install them, don't commit them.
+# (The fonts ship inside Meslo.zip; raw .ttf files can be large.)
+*.ttf
+*.otf
